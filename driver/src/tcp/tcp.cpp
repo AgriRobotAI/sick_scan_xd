@@ -17,6 +17,7 @@
 #include <arpa/inet.h>  // for sockaddr_in and inet_ntoa()
 #endif
 #include <string.h>     // for memset()
+#include <sys/time.h>   // for struct timeval
 #include <netdb.h>      // for hostent
 #include <iostream>     // for cout
 #ifndef _MSC_VER
